@@ -1,5 +1,7 @@
 # In the Hunt Recompiled para Apple Silicon
 
+Español · [English](README.en.md)
+
 Proyecto no oficial de Luis Arias (EddyKine) para la edición estadounidense de PlayStation, **SLUS-00172**, basado en [PSXRecomp](https://github.com/RetroPortingToolKit/psxrecomp) y [recomp-ui](https://github.com/RetroPortingToolKit/recomp-ui). Se probó el arranque y la reproducción de audio de la versión Release en un Mac mini M4. No se ha validado toda la campaña ni otros equipos, regiones o plataformas.
 
 El repositorio contiene la configuración y los scripts necesarios para generar la compilación localmente. **No incluye el juego, su ejecutable, código generado a partir del disco, una BIOS comercial ni un binario precompilado.** OpenBIOS es el firmware libre que aporta el proyecto base.
