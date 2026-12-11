@@ -1,0 +1,54 @@
+# Autofilled by tools/new_project_layout/probe_disc.py from your legal dump.
+# Review before shipping. Runtime quirks / overlay seeds still need hand work.
+
+[game]
+name = "In the Hunt"
+id = "SLUS-00172"
+players = 2
+exe = "disc/SLUS_001.72"
+disc = "disc/In the Hunt.cue"
+load_address = "0x80020000"
+entry_pc = "0x80022388"
+text_size = "0x0002C000"
+stack_base = "0x801FFFF0"
+
+# Digests are for data Track 01 (first BINARY FILE / TRACK 01).
+[prepare_disc]
+out_dir = "disc"
+bin_name = "In the Hunt (Track 01).bin"
+cue_name = "In the Hunt.cue"
+boot_exe = "SLUS_001.72"
+known_sizes = [14591808]
+known_md5 = [
+  "90b80b3298d367f710605e1522bd5183",
+]
+known_sha1 = [
+  "af17a02f7a967d3f2fdca37716b3269638337e39",
+]
+known_crc32 = [
+  "87f818e9",
+]
+
+[recompiler]
+seeds = "ghidra_funcs.txt"
+out_dir = "build/generated/game"
+strict = true
+
+[runtime]
+window_title = "In the Hunt Recompiled"
+memcard_dir = "saves"
+overlay_cache = true
+
+[video]
+renderer = "opengl"
+aspect_ratio = "4:3"
+
+[controller]
+default_mode = "digital"
+
+# Online mount gate: digests + track count + optional TOC fingerprint
+# (see docs/NETPLAY.md).
+[netplay]
+require_cue = true
+required_tracks = 30
+required_disc_fp = "3d5f7166fe9b9a55f377ee293442b92bfa7c2458cada6746fd3bd8431e9de444"
